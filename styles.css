@@ -54,6 +54,55 @@ footer {
   z-index: 1;
 }
 
+.legal-page {
+  display: block;
+  min-height: 100svh;
+  padding: clamp(2rem, 7vw, 6rem) 1.5rem;
+  overflow: visible;
+}
+
+.legal-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 46rem);
+  margin: 0 auto;
+}
+
+.legal-content h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(3.5rem, 11vw, 7rem);
+}
+
+.legal-content h2 {
+  margin: 2.75rem 0 0.75rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: normal;
+  letter-spacing: -0.03em;
+}
+
+.legal-content p {
+  margin: 0.9rem 0;
+  color: #c3c1ba;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.legal-content .legal-effective {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legal-content a:not(.github-link) {
+  color: var(--ink);
+  text-decoration-color: var(--flare);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25rem;
+}
+
 .eyebrow {
   margin: 0;
   color: var(--muted);
@@ -183,5 +232,10 @@ a:focus-visible {
   footer p {
     font-size: 0.56rem;
     text-align: right;
+  }
+
+  footer {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
