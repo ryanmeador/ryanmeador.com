@@ -48,6 +48,7 @@ main::before {
 
 .introduction,
 .profile,
+.projects,
 footer {
   grid-column: 2;
   position: relative;
@@ -132,6 +133,47 @@ h1 {
   color: #c3c1ba;
 }
 
+.projects {
+  width: min(100%, 38rem);
+  margin-bottom: clamp(4rem, 12vh, 8rem);
+}
+
+.projects h2 {
+  margin: 0 0 1.4rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: normal;
+  letter-spacing: -0.04em;
+}
+
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-list li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.project-list h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.project-list a {
+  color: var(--ink);
+  text-decoration-color: var(--flare);
+  text-underline-offset: 0.25rem;
+}
+
+.project-list p {
+  margin: 0;
+  color: #c3c1ba;
+  line-height: 1.5;
+}
+
 footer {
   display: flex;
   align-items: baseline;
@@ -168,7 +210,7 @@ a:focus-visible {
   }
 
   .introduction {
-    margin-top: 6.5rem;
+    margin-top: 5rem;
   }
 
   h1 {
